@@ -1,0 +1,6 @@
+{
+  "name": "Asisten Belajar AI",
+  "description": "Asisten belajar dan tutor interaktif berbasis AI yang membantu menjelaskan materi, membuat kuis, dan merangkum pelajaran secara instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
